@@ -1,0 +1,779 @@
+{
+  "label": "before",
+  "url": "http://127.0.0.1:5181/",
+  "date": "2026-12-03T20:04:37.114Z",
+  "results": [
+    {
+      "scenario": "desktop",
+      "viewport": "1920x1080@1x",
+      "cpuThrottle": 1,
+      "readyMs": 4020.7,
+      "boot": {
+        "longTasks": 2,
+        "totalBlockingMs": 3048,
+        "longestTaskMs": 2159,
+        "topTasks": [
+          [
+            1737,
+            2159
+          ],
+          [
+            672,
+            989
+          ]
+        ],
+        "domContentLoadedMs": 1661.3,
+        "fcpMs": 1656,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 180,
+          "frameP50": 5.6,
+          "frameP95": 5.7,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 180,
+          "cpuBusyPct": 21.7,
+          "cpuMsPerFrame": 1.2,
+          "gpuMsAvg": 2.8,
+          "gpuMsP95": 3.7
+        },
+        {
+          "chapter": "cube",
+          "fps": 174.6,
+          "frameP50": 5.6,
+          "frameP95": 5.7,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 174.6,
+          "cpuBusyPct": 58.5,
+          "cpuMsPerFrame": 3.4,
+          "gpuMsAvg": 3.6,
+          "gpuMsP95": 5.6
+        },
+        {
+          "chapter": "process",
+          "fps": 180,
+          "frameP50": 5.6,
+          "frameP95": 5.7,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 180,
+          "cpuBusyPct": 28.9,
+          "cpuMsPerFrame": 1.6,
+          "gpuMsAvg": 4.1,
+          "gpuMsP95": 7.1
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 1910,
+        "height": 1080,
+        "dpr": 1,
+        "msaa": 4,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 1
+    },
+    {
+      "scenario": "desktop",
+      "viewport": "1920x1080@1x",
+      "cpuThrottle": 1,
+      "readyMs": 3954.1,
+      "boot": {
+        "longTasks": 3,
+        "totalBlockingMs": 3153,
+        "longestTaskMs": 1920,
+        "topTasks": [
+          [
+            1822,
+            1920
+          ],
+          [
+            164,
+            1316
+          ],
+          [
+            3787,
+            67
+          ]
+        ],
+        "domContentLoadedMs": 1481,
+        "fcpMs": 1468,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 180,
+          "frameP50": 5.6,
+          "frameP95": 5.7,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 180,
+          "cpuBusyPct": 22.7,
+          "cpuMsPerFrame": 1.3,
+          "gpuMsAvg": 2.8,
+          "gpuMsP95": 3.9
+        },
+        {
+          "chapter": "cube",
+          "fps": 173.9,
+          "frameP50": 5.6,
+          "frameP95": 5.8,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 173.9,
+          "cpuBusyPct": 61.1,
+          "cpuMsPerFrame": 3.6,
+          "gpuMsAvg": 3.9,
+          "gpuMsP95": 5.6
+        },
+        {
+          "chapter": "process",
+          "fps": 180,
+          "frameP50": 5.6,
+          "frameP95": 5.7,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 180,
+          "cpuBusyPct": 33,
+          "cpuMsPerFrame": 1.8,
+          "gpuMsAvg": 3.9,
+          "gpuMsP95": 7.7
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 1910,
+        "height": 1080,
+        "dpr": 1,
+        "msaa": 4,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 2
+    },
+    {
+      "scenario": "desktop",
+      "viewport": "1920x1080@1x",
+      "cpuThrottle": 1,
+      "readyMs": 5081.3,
+      "boot": {
+        "longTasks": 2,
+        "totalBlockingMs": 4508,
+        "longestTaskMs": 3963,
+        "topTasks": [
+          [
+            841,
+            3963
+          ],
+          [
+            150,
+            645
+          ]
+        ],
+        "domContentLoadedMs": 795.4,
+        "fcpMs": 2300,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 178.6,
+          "frameP50": 5.6,
+          "frameP95": 5.7,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 178.6,
+          "cpuBusyPct": 29.6,
+          "cpuMsPerFrame": 1.7,
+          "gpuMsAvg": 2.9,
+          "gpuMsP95": 6.2
+        },
+        {
+          "chapter": "cube",
+          "fps": 152.6,
+          "frameP50": 5.6,
+          "frameP95": 11.2,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 152.6,
+          "cpuBusyPct": 67.5,
+          "cpuMsPerFrame": 4.4,
+          "gpuMsAvg": 4.3,
+          "gpuMsP95": 7.4
+        },
+        {
+          "chapter": "process",
+          "fps": 177.6,
+          "frameP50": 5.6,
+          "frameP95": 5.7,
+          "jank33": 0,
+          "hitch50": 0,
+          "drawnFps": 177.6,
+          "cpuBusyPct": 39.6,
+          "cpuMsPerFrame": 2.2,
+          "gpuMsAvg": 3.5,
+          "gpuMsP95": 6.9
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 1910,
+        "height": 1080,
+        "dpr": 1,
+        "msaa": 4,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 3
+    },
+    {
+      "scenario": "mobile-4x",
+      "viewport": "390x844@3x",
+      "cpuThrottle": 4,
+      "readyMs": 5047.7,
+      "boot": {
+        "longTasks": 13,
+        "totalBlockingMs": 3154,
+        "longestTaskMs": 1999,
+        "topTasks": [
+          [
+            2088,
+            1999
+          ],
+          [
+            666,
+            665
+          ],
+          [
+            4249,
+            254
+          ],
+          [
+            4101,
+            121
+          ]
+        ],
+        "domContentLoadedMs": 1330.5,
+        "fcpMs": 1092,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 104,
+          "frameP50": 5.6,
+          "frameP95": 22.2,
+          "jank33": 0.8,
+          "hitch50": 0,
+          "drawnFps": 104,
+          "cpuBusyPct": 92.3,
+          "cpuMsPerFrame": 8.9,
+          "gpuMsAvg": 0.6,
+          "gpuMsP95": 1.3
+        },
+        {
+          "chapter": "cube",
+          "fps": 85.1,
+          "frameP50": 11.1,
+          "frameP95": 27.7,
+          "jank33": 1.9,
+          "hitch50": 0.2,
+          "drawnFps": 85.1,
+          "cpuBusyPct": 92.3,
+          "cpuMsPerFrame": 11,
+          "gpuMsAvg": 3.4,
+          "gpuMsP95": 6.4
+        },
+        {
+          "chapter": "process",
+          "fps": 120.1,
+          "frameP50": 5.6,
+          "frameP95": 16.7,
+          "jank33": 0.2,
+          "hitch50": 0,
+          "drawnFps": 120.1,
+          "cpuBusyPct": 90.8,
+          "cpuMsPerFrame": 7.7,
+          "gpuMsAvg": 0.8,
+          "gpuMsP95": 3.8
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 527,
+        "height": 1139,
+        "dpr": 1.35,
+        "msaa": 2,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 1
+    },
+    {
+      "scenario": "mobile-4x",
+      "viewport": "390x844@3x",
+      "cpuThrottle": 4,
+      "readyMs": 6904.9,
+      "boot": {
+        "longTasks": 11,
+        "totalBlockingMs": 3986,
+        "longestTaskMs": 2427,
+        "topTasks": [
+          [
+            2921,
+            2427
+          ],
+          [
+            2132,
+            471
+          ],
+          [
+            5383,
+            415
+          ],
+          [
+            5970,
+            249
+          ]
+        ],
+        "domContentLoadedMs": 2598.7,
+        "fcpMs": 1520,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 96.3,
+          "frameP50": 5.6,
+          "frameP95": 22.3,
+          "jank33": 1.7,
+          "hitch50": 0.6,
+          "drawnFps": 96.3,
+          "cpuBusyPct": 90,
+          "cpuMsPerFrame": 9.4,
+          "gpuMsAvg": 0.7,
+          "gpuMsP95": 1.3
+        },
+        {
+          "chapter": "cube",
+          "fps": 53.6,
+          "frameP50": 16.5,
+          "frameP95": 44.6,
+          "jank33": 12.3,
+          "hitch50": 3.4,
+          "drawnFps": 53.6,
+          "cpuBusyPct": 95.7,
+          "cpuMsPerFrame": 18.1,
+          "gpuMsAvg": 4.1,
+          "gpuMsP95": 9.8
+        },
+        {
+          "chapter": "process",
+          "fps": 44.6,
+          "frameP50": 16.7,
+          "frameP95": 61,
+          "jank33": 13.8,
+          "hitch50": 6.7,
+          "drawnFps": 44.6,
+          "cpuBusyPct": 97.2,
+          "cpuMsPerFrame": 21.9,
+          "gpuMsAvg": 0.7,
+          "gpuMsP95": 1.2
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 527,
+        "height": 1139,
+        "dpr": 1.35,
+        "msaa": 2,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 2
+    },
+    {
+      "scenario": "mobile-4x",
+      "viewport": "390x844@3x",
+      "cpuThrottle": 4,
+      "readyMs": 6448.7,
+      "boot": {
+        "longTasks": 13,
+        "totalBlockingMs": 3754,
+        "longestTaskMs": 1993,
+        "topTasks": [
+          [
+            3473,
+            1993
+          ],
+          [
+            1032,
+            1197
+          ],
+          [
+            5566,
+            209
+          ],
+          [
+            6144,
+            192
+          ]
+        ],
+        "domContentLoadedMs": 2228.2,
+        "fcpMs": 1268,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 100.5,
+          "frameP50": 5.6,
+          "frameP95": 27.7,
+          "jank33": 1,
+          "hitch50": 0.4,
+          "drawnFps": 100.5,
+          "cpuBusyPct": 91.8,
+          "cpuMsPerFrame": 9.2,
+          "gpuMsAvg": 0.7,
+          "gpuMsP95": 1.2
+        },
+        {
+          "chapter": "cube",
+          "fps": 81.3,
+          "frameP50": 11.1,
+          "frameP95": 27.8,
+          "jank33": 2.2,
+          "hitch50": 0.7,
+          "drawnFps": 81.3,
+          "cpuBusyPct": 95.4,
+          "cpuMsPerFrame": 11.8,
+          "gpuMsAvg": 3.5,
+          "gpuMsP95": 6.7
+        },
+        {
+          "chapter": "process",
+          "fps": 88.4,
+          "frameP50": 11,
+          "frameP95": 22.3,
+          "jank33": 2.5,
+          "hitch50": 0.7,
+          "drawnFps": 88.4,
+          "cpuBusyPct": 93.9,
+          "cpuMsPerFrame": 10.7,
+          "gpuMsAvg": 0.8,
+          "gpuMsP95": 3.4
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 527,
+        "height": 1139,
+        "dpr": 1.35,
+        "msaa": 2,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 3
+    },
+    {
+      "scenario": "mobile-6x",
+      "viewport": "390x844@3x",
+      "cpuThrottle": 6,
+      "readyMs": 9407.1,
+      "boot": {
+        "longTasks": 7,
+        "totalBlockingMs": 4260,
+        "longestTaskMs": 2450,
+        "topTasks": [
+          [
+            4922,
+            2450
+          ],
+          [
+            2975,
+            825
+          ],
+          [
+            3972,
+            496
+          ],
+          [
+            7431,
+            326
+          ]
+        ],
+        "domContentLoadedMs": 3795.6,
+        "fcpMs": 2196,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 54.6,
+          "frameP50": 11.2,
+          "frameP95": 50,
+          "jank33": 9.9,
+          "hitch50": 5.1,
+          "drawnFps": 54.6,
+          "cpuBusyPct": 95.4,
+          "cpuMsPerFrame": 17.5,
+          "gpuMsAvg": 0.6,
+          "gpuMsP95": 0.9
+        },
+        {
+          "chapter": "cube",
+          "fps": 31.7,
+          "frameP50": 27.7,
+          "frameP95": 72.2,
+          "jank33": 31.6,
+          "hitch50": 16.5,
+          "drawnFps": 31.7,
+          "cpuBusyPct": 97.3,
+          "cpuMsPerFrame": 31.3,
+          "gpuMsAvg": 4.5,
+          "gpuMsP95": 13.5
+        },
+        {
+          "chapter": "process",
+          "fps": 26,
+          "frameP50": 27.6,
+          "frameP95": 122.2,
+          "jank33": 33.1,
+          "hitch50": 20,
+          "drawnFps": 26,
+          "cpuBusyPct": 96.2,
+          "cpuMsPerFrame": 38.1,
+          "gpuMsAvg": 0.8,
+          "gpuMsP95": 1.1
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 527,
+        "height": 1139,
+        "dpr": 1.35,
+        "msaa": 2,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 1
+    },
+    {
+      "scenario": "mobile-6x",
+      "viewport": "390x844@3x",
+      "cpuThrottle": 6,
+      "readyMs": 8508.4,
+      "boot": {
+        "longTasks": 10,
+        "totalBlockingMs": 5965,
+        "longestTaskMs": 2783,
+        "topTasks": [
+          [
+            374,
+            2783
+          ],
+          [
+            4818,
+            2041
+          ],
+          [
+            7974,
+            366
+          ],
+          [
+            6943,
+            287
+          ]
+        ],
+        "domContentLoadedMs": 3153.7,
+        "fcpMs": 4208,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 42.8,
+          "frameP50": 16.6,
+          "frameP95": 72.3,
+          "jank33": 15.9,
+          "hitch50": 8.4,
+          "drawnFps": 42.8,
+          "cpuBusyPct": 98.8,
+          "cpuMsPerFrame": 23.3,
+          "gpuMsAvg": 0.6,
+          "gpuMsP95": 1
+        },
+        {
+          "chapter": "cube",
+          "fps": 40.7,
+          "frameP50": 16.8,
+          "frameP95": 55.7,
+          "jank33": 23.8,
+          "hitch50": 10.4,
+          "drawnFps": 40.7,
+          "cpuBusyPct": 93.9,
+          "cpuMsPerFrame": 23.6,
+          "gpuMsAvg": 4.3,
+          "gpuMsP95": 14.4
+        },
+        {
+          "chapter": "process",
+          "fps": 71.8,
+          "frameP50": 11.1,
+          "frameP95": 33.4,
+          "jank33": 4.2,
+          "hitch50": 2,
+          "drawnFps": 71.8,
+          "cpuBusyPct": 91.8,
+          "cpuMsPerFrame": 12.9,
+          "gpuMsAvg": 1.2,
+          "gpuMsP95": 4.7
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 527,
+        "height": 1139,
+        "dpr": 1.35,
+        "msaa": 2,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 2
+    },
+    {
+      "scenario": "mobile-6x",
+      "viewport": "390x844@3x",
+      "cpuThrottle": 6,
+      "readyMs": 7119.1,
+      "boot": {
+        "longTasks": 12,
+        "totalBlockingMs": 4304,
+        "longestTaskMs": 2277,
+        "topTasks": [
+          [
+            2989,
+            2277
+          ],
+          [
+            1866,
+            394
+          ],
+          [
+            5427,
+            374
+          ],
+          [
+            6442,
+            355
+          ]
+        ],
+        "domContentLoadedMs": 2260.3,
+        "fcpMs": 1720,
+        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F08) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "timer": true,
+        "engine": "webgl2",
+        "tier": null
+      },
+      "chapters": [
+        {
+          "chapter": "hero",
+          "fps": 75.8,
+          "frameP50": 11.1,
+          "frameP95": 33.4,
+          "jank33": 4,
+          "hitch50": 0.5,
+          "drawnFps": 75.8,
+          "cpuBusyPct": 92.8,
+          "cpuMsPerFrame": 12.3,
+          "gpuMsAvg": 0.8,
+          "gpuMsP95": 1.3
+        },
+        {
+          "chapter": "cube",
+          "fps": 69,
+          "frameP50": 11.1,
+          "frameP95": 33.4,
+          "jank33": 4.3,
+          "hitch50": 1.7,
+          "drawnFps": 69,
+          "cpuBusyPct": 93.2,
+          "cpuMsPerFrame": 14.2,
+          "gpuMsAvg": 3.5,
+          "gpuMsP95": 7.7
+        },
+        {
+          "chapter": "process",
+          "fps": 62.5,
+          "frameP50": 11.1,
+          "frameP95": 39,
+          "jank33": 7.7,
+          "hitch50": 1.3,
+          "drawnFps": 62.5,
+          "cpuBusyPct": 92.4,
+          "cpuMsPerFrame": 14.9,
+          "gpuMsAvg": 1.1,
+          "gpuMsP95": 4.2
+        }
+      ],
+      "performance": null,
+      "engine": "webgl2",
+      "rendererAfter": {
+        "width": 527,
+        "height": 1139,
+        "dpr": 1.35,
+        "msaa": 2,
+        "profile": "auto",
+        "tier": null,
+        "adaptiveScale": null
+      },
+      "run": 3
+    }
+  ]
+}

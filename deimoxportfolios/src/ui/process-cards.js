@@ -25,15 +25,21 @@ export class ProcessCards {
  reset(){this.pointerIndex=-1;this.focusIndex=-1;this.gesture=null;for(const item of this.items)item.target=0;}
  update(scene,dt,enabled){
   if(!enabled)this.reset();
-  const owner=this.pointerIndex>=0?this.pointerIndex:this.focusIndex;
+  const owner=this.pointerIndex>=0?this.pointerIndex:this.focusIndex,visible=scene.weights[2]>.001;let moving=false;
+  for(const item of this.items){item.target=+(enabled&&item.index===owner);advanceProcessSurface(item,dt,scene.reduced);if(item.hover>0||item.scale!==1||item.lift!==0)moving=true;}
+  // Off-chapter and at rest: no DOM writes or layout reads. Reading rects right after writing
+  // styles forced one synchronous layout per card on every frame, even on the first chapter.
+  if(!visible&&!moving&&this.parked){scene.surfaces=this.items;return;}
+  this.parked=!visible&&!moving;
+  // All writes first (skipping unchanged values), then all reads: at most one layout per frame.
   for(const item of this.items){
-   item.target=+(enabled&&item.index===owner);advanceProcessSurface(item,dt,scene.reduced);
-   item.el.style.transform=`translate3d(0,${item.lift.toFixed(3)}px,0) scale(${item.scale.toFixed(5)})`;
-   item.el.style.setProperty('--process-light',item.hover.toFixed(4));
-   item.el.style.setProperty('--process-rgb',item.color.map(v=>Math.round(v*255)).join(' '));
-   item.el.classList.toggle('is-illuminated',item.hover>.04);
-   const r=item.el.getBoundingClientRect();item.rect=[r.left/scene.width,r.top/scene.height,r.width/scene.width,r.height/scene.height];item.cssSize=[item.el.clientWidth,item.el.clientHeight];
+   const transform=`translate3d(0,${item.lift.toFixed(3)}px,0) scale(${item.scale.toFixed(5)})`,light=item.hover.toFixed(4);
+   if(item.lastTransform!==transform){item.el.style.transform=transform;item.lastTransform=transform;}
+   if(item.lastLight!==light){item.el.style.setProperty('--process-light',light);item.lastLight=light;}
+   if(!item.rgbSet){item.el.style.setProperty('--process-rgb',item.color.map(v=>Math.round(v*255)).join(' '));item.rgbSet=true;}
+   const lit=item.hover>.04;if(item.lit!==lit){item.el.classList.toggle('is-illuminated',lit);item.lit=lit;}
   }
+  for(const item of this.items){const r=item.el.getBoundingClientRect();item.rect=[r.left/scene.width,r.top/scene.height,r.width/scene.width,r.height/scene.height];item.cssSize=[item.el.clientWidth,item.el.clientHeight];}
   const strongest=this.items.reduce((a,b)=>a.hover>b.hover?a:b),amount=strongest.hover;
   for(const item of this.items)item.dim=item===strongest?0:amount*.18;
   scene.processColor=amount>.003?strongest.color:[.88,.92,.96];scene.processHover=amount>.003?strongest.index:-1;scene.processLight=amount;

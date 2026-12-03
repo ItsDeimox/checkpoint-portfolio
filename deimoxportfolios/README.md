@@ -21,3 +21,5 @@ For normal editing after unpacking, run `node tools/server.mjs` and `node tools/
 The snapshot SHA-256 is checked before writing source; every source file and image has its own integrity check. `/build-info.json` identifies the active production build. No credentials, private connection metadata or server-side dependencies are required.
 
 Local pre-deployment verification: 73 unit tests passed and all 50 runtime build files compared byte-for-byte with the approved ZIP build.
+
+Performance stage (adaptive quality for any device, measurements and how to re-run them): see `docs/PERFORMANCE.md`.
